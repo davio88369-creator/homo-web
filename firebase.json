@@ -1,0 +1,11 @@
+{
+  "hosting": {
+    "public": "交付版",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**",
+      "**/*.md"
+    ]
+  }
+}
